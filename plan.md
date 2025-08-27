@@ -1,0 +1,8 @@
+- Positional encoding 
+- Single-head attention
+- Multi-head wrapper.
+- Encoder block.
+- Decoder block 
+- Full encoder/decoder modules.
+- Forward pass.
+- Training loop + real spectrograms.
